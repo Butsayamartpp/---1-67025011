@@ -1,0 +1,51 @@
+###
+GET http://localhost:3000/api/users
+
+###
+GET http://localhost:3000/api/roles
+
+###
+GET http://localhost:3000/api/users/10
+
+###
+POST http://localhost:3000/api/users
+Content-Type: application/json
+
+
+{
+    "name": "John Doe",
+    "email": "John@doe.com",
+    "phone": "0950572463"
+}
+
+
+
+
+
+###
+GET http://localhost:3000/api/employee
+
+###
+PUT  http://localhost:3000/api/employee/67025011
+
+
+###
+DELETE http://localhost:3000/api/employee/67025011
+
+
+ 
+###
+POST  http://localhost:3000/api/employee
+Content-Type: application/json
+
+
+{
+    "name": "Butsayamart",
+    "lastName" : "Panyangam",
+    "Position" : "fontEnd Dev",
+    "Salary" :60000,
+    "hireDate" : "17/02/2568"
+}
+
+
+
